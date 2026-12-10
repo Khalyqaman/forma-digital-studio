@@ -1000,7 +1000,7 @@
 
 .pricing-grid {
   display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-template-columns: repeat(4, minmax(0, 1fr));
   align-items: stretch;
   gap: 13px;
   margin-top: 53px;
@@ -1504,6 +1504,10 @@
   .faq-layout,
   .contact-layout {
     gap: 55px;
+  }
+
+  .pricing-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 }
 
